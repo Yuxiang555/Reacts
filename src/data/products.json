@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "PERSONA 5 ROYAL (PC)",
+    "price": 59,
+    "image": "https://tedishop.vn/wp-content/uploads/2024/02/Persona-5-Royal.webp"
+  },
+  {
+    "id": 2,
+    "name": "YAKUZA 0 (PC)",
+    "price": 29,
+    "image": "https://gaming-cdn.com/images/products/3104/616x353/yakuza-0-pc-steam-cover.jpg?v=1768475875"
+  },
+  {
+    "id": 3,
+    "name": "NIE:R AUTOMATA (PC)",
+    "price": 39,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/524220/capsule_616x353.jpg?t=1773364834"
+  },
+  {
+    "id": 4,
+    "name": "PERSONA 4 GOLDEN (PC)",
+    "price": 29,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1113000/capsule_616x353.jpg"
+  },
+  {
+    "id": 5,
+    "name": "HADES (PC)",
+    "price": 25,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/capsule_616x353.jpg"
+  },
+  {
+    "id": 6,
+    "name": "HI-FI RUSH (PC)",
+    "price": 30,
+    "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1817230/capsule_616x353.jpg"
+  }
+]
